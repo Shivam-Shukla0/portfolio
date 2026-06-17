@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Aurora | xyz Portfolio</title>
+    
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<!-- ==========================================
+     ENVIRONMENT & BACKGROUND
+     Renders the dynamic gradient orbs and grid
+     ========================================== -->
+<div class="background-canvas">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+</div>
+
+<!-- Command Palette Modal -->
+<div class="command-palette-overlay">
+    <div class="command-palette">
+        <input type="text" placeholder="Type a command or search... (e.g. 'projects')" class="cmd-input">
+        <div class="cmd-results"></div>
+    </div>
+</div>
+
+<!-- ==========================================
+     GLOBAL NAVIGATION
+     Sticky top bar with scrollspy links
+     ========================================== -->
+<nav>
+    <div class="logo">xyz_</div>
+    <div class="nav-links">
+        <a href="#hero" class="active">Terminal</a>
+        <a href="#about">About</a>
+        <a href="#education">Timeline</a>
+        <a href="#skills">Architecture</a>
+        <a href="#projects">Projects</a>
+    </div>
+</nav>
+
+<main>
+    <!-- ==========================================
+         HERO SECTION (Introduction & Dashboard)
+         Main landing view with typewriter and stats
+         ========================================== -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title reveal">
+                <span class="line"><span class="line-inner">HELLO,</span></span><br>
+                <span class="line"><span class="line-inner">I AM XYZ.</span></span>
+            </h1>
+            <div class="hero-subtitle reveal" style="transition-delay: 0.3s;">
+                <span class="badge">2ND YEAR CS STUDENT</span>
+                <span class="subtitle-text typewriter-container"></span>
+            </div>
+            
+            <div class="hero-dashboard">
+                <div class="dash-card status reveal" style="transition-delay: 0.2s;">
+                    <span class="mono-label" style="color: var(--accent-mint)">STATUS</span>
+                    <div class="status-indicator"><span class="dot"></span> Available for Internships</div>
+                </div>
+                <div class="dash-card focus reveal" style="transition-delay: 0.3s;">
+                    <span class="mono-label" style="color: var(--accent-violet)">CURRENT FOCUS</span>
+                    <div>Algorithms & Web Architectures</div>
+                </div>
+                <div class="dash-card metrics reveal" style="transition-delay: 0.4s;">
+                    <span class="mono-label" style="color: var(--accent-orange)">METRICS</span>
+                    <div class="metric-grid">
+                        <div class="metric">
+                            <span class="value counter" data-target="3">0</span>
+                            <span class="label">Projects</span>
+                        </div>
+                        <div class="metric">
+                            <span class="value counter" data-target="200">0</span>
+                            <span class="label">DSA Solved</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT SECTION (Identity & Philosophy)
+         ========================================== -->
+    <section id="about">
+        <h2 class="section-title reveal">Identity<span class="blinking-cursor">_</span></h2>
+        <div class="about-content reveal">
+            <p class="body-large">I am a second-year computer science student who treats code as a craft. I specialize in bridging the gap between highly aesthetic frontend interfaces and robust, scalable backend systems. My approach combines design thinking with deep technical rigor to architect digital experiences that feel alive.</p>
+        </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education">
+        <h2 class="section-title reveal">Execution_Timeline</h2>
+        <div class="timeline">
+            <div class="timeline-progress"></div>
+            <div class="timeline-item left reveal">
+                <div class="timeline-content tilt-card">
+                    <div class="timeline-date">2024 - Present</div>
+                    <h3>B.S. Computer Science</h3>
+                    <p>Sophomore year. Deep diving into Data Structures, Algorithms, and System Level Programming. GPA: 3.9/4.0</p>
+                </div>
+            </div>
+            <div class="timeline-item right reveal">
+                <div class="timeline-content tilt-card">
+                    <div class="timeline-date">Winter 2025</div>
+                    <h3>Open Source Contributor</h3>
+                    <p>Started actively contributing to major frontend UI libraries, fixing core bugs and improving accessibility standards.</p>
+                </div>
+            </div>
+            <div class="timeline-item left reveal">
+                <div class="timeline-content tilt-card">
+                    <div class="timeline-date">Fall 2024</div>
+                    <h3>Hackathon Finalist</h3>
+                    <p>Led frontend development for a real-time collaborative workspace app using WebSockets and React, securing top 5 out of 100 teams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Architecture -->
+    <section id="skills">
+        <h2 class="section-title reveal">Tech_Architecture</h2>
+        <div class="architecture-map">
+            <div class="arch-layer reveal">
+                <div class="arch-header">CLIENT_LAYER // Presentation & Interactivity</div>
+                <div class="arch-nodes">
+                    <div class="arch-node">React / Next.js</div>
+                    <div class="arch-node">TypeScript</div>
+                    <div class="arch-node">Framer Motion</div>
+                    <div class="arch-node">Tailwind / Vanilla CSS</div>
+                    <div class="arch-node">WebGL / Three.js</div>
+                </div>
+            </div>
+            <div class="arch-layer reveal">
+                <div class="arch-header">SERVICE_LAYER // Business Logic & API</div>
+                <div class="arch-nodes">
+                    <div class="arch-node">Node.js / Express</div>
+                    <div class="arch-node">RESTful APIs</div>
+                    <div class="arch-node">Python / FastAPI</div>
+                </div>
+            </div>
+            <div class="arch-layer reveal">
+                <div class="arch-header">DATA_LAYER // Persistence & Caching</div>
+                <div class="arch-nodes">
+                    <div class="arch-node">PostgreSQL</div>
+                    <div class="arch-node">MongoDB</div>
+                </div>
+            </div>
+            <div class="arch-layer reveal">
+                <div class="arch-header">INFRASTRUCTURE // Deployment</div>
+                <div class="arch-nodes">
+                    <div class="arch-node">Git / GitHub</div>
+                    <div class="arch-node">Docker</div>
+                    <div class="arch-node">Vercel / Netlify</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Case Studies -->
+    <section id="projects">
+        <h2 class="section-title reveal">Case_Studies</h2>
+        <div class="project-filters reveal">
+            <button class="filter-btn active" data-filter="all">All Subsystems</button>
+            <button class="filter-btn" data-filter="frontend">Frontend Intensive</button>
+            <button class="filter-btn" data-filter="fullstack">Fullstack Architecture</button>
+        </div>
+        <div class="project-grid">
+            
+            <div class="project-card tilt-card reveal" data-tech="fullstack react node">
+                <div class="project-header">
+                    <h3 class="project-title">Nexus Workspace</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Socket.io</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="case-section">
+                        <h4>[ The Problem ]</h4>
+                        <p>Remote teams struggle with latency in collaborative text editing, leading to conflicting state.</p>
+                    </div>
+                    <div class="case-section">
+                        <h4>[ Engineering Solution ]</h4>
+                        <p>Implemented Operational Transformation algorithms over WebSockets to sync edits seamlessly.</p>
+                    </div>
+                </div>
+                <div class="project-footer">
+                    <a href="#" class="project-link">View Repo / Source →</a>
+                    <a href="#" class="project-link">Live Production →</a>
+                </div>
+            </div>
+
+            <div class="project-card tilt-card reveal" data-tech="frontend react threejs">
+                <div class="project-header">
+                    <h3 class="project-title">Aura Data Visualizer</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Three.js</span>
+                        <span class="tech-tag">WebGL</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="case-section">
+                        <h4>[ The Problem ]</h4>
+                        <p>Complex multivariate financial data sets are often represented in flat, hard-to-read 2D tables.</p>
+                    </div>
+                    <div class="case-section">
+                        <h4>[ Engineering Solution ]</h4>
+                        <p>Developed a 60fps WebGL rendering engine using custom shaders to map data into a navigable 3D space.</p>
+                    </div>
+                </div>
+                <div class="project-footer">
+                    <a href="#" class="project-link">View Repo / Source →</a>
+                    <a href="#" class="project-link">Live Production →</a>
+                </div>
+            </div>
+            
+            <div class="project-card tilt-card reveal" data-tech="fullstack python django">
+                <div class="project-header">
+                    <h3 class="project-title">Log Aggregator</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="case-section">
+                        <h4>[ The Problem ]</h4>
+                        <p>Microservices spread across various containers make debugging almost impossible without centralized logs.</p>
+                    </div>
+                    <div class="case-section">
+                        <h4>[ Engineering Solution ]</h4>
+                        <p>Engineered an ingestion service with bulk-insert pipelines to Postgres for fast full-text search.</p>
+                    </div>
+                </div>
+                <div class="project-footer">
+                    <a href="#" class="project-link">View Repo / Source →</a>
+                    <a href="#" class="project-link">Live Production →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT / CTA SECTION
+         Interactive glassmorphic card for outreach
+         ========================================== -->
+    <section id="contact" class="contact-section">
+        <div class="contact-card reveal">
+            <h2 class="section-title" style="justify-content: center;">
+                <span class="accent-color" style="margin-right: 12px; color: var(--accent-mint);">&lt;/&gt;</span>Initiate_Connection
+            </h2>
+            <p class="contact-text">
+                I am actively seeking Software Engineering internships for Summer 2027. If you're building high-performance applications, my inbox is open.
+            </p>
+            <div class="contact-actions">
+                <a href="mailto:xyz@example.com" class="btn primary magnetic-btn">
+                    <span class="btn-content">Initialize Handshake (Email)</span>
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
